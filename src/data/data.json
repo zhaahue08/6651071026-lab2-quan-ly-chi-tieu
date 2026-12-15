@@ -1,0 +1,194 @@
+[
+ {
+  "id": 1,
+  "title": "Ăn sáng bún bò",
+  "category": "Ăn uống",
+  "amount": 45000,
+  "date": "2026-12-01",
+  "note": "Khoản chi ăn sáng bún bò trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 2,
+  "title": "Cà phê với bạn",
+  "category": "Ăn uống",
+  "amount": 39000,
+  "date": "2026-12-02",
+  "note": "Khoản chi cà phê với bạn trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 3,
+  "title": "Cơm trưa văn phòng",
+  "category": "Ăn uống",
+  "amount": 55000,
+  "date": "2026-12-03",
+  "note": "Khoản chi cơm trưa văn phòng trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 4,
+  "title": "Trà sữa",
+  "category": "Ăn uống",
+  "amount": 48000,
+  "date": "2026-12-04",
+  "note": "Khoản chi trà sữa trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 5,
+  "title": "Đi chợ cuối tuần",
+  "category": "Ăn uống",
+  "amount": 320000,
+  "date": "2026-12-05",
+  "note": "Khoản chi đi chợ cuối tuần trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 6,
+  "title": "Xăng xe máy",
+  "category": "Di chuyển",
+  "amount": 70000,
+  "date": "2026-12-06",
+  "note": "Khoản chi xăng xe máy trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 7,
+  "title": "Grab đi học",
+  "category": "Di chuyển",
+  "amount": 62000,
+  "date": "2026-12-07",
+  "note": "Khoản chi grab đi học trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 8,
+  "title": "Vé xe buýt tháng",
+  "category": "Di chuyển",
+  "amount": 140000,
+  "date": "2026-12-08",
+  "note": "Khoản chi vé xe buýt tháng trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 9,
+  "title": "Gửi xe tháng",
+  "category": "Di chuyển",
+  "amount": 120000,
+  "date": "2026-12-09",
+  "note": "Khoản chi gửi xe tháng trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 10,
+  "title": "Áo thun",
+  "category": "Mua sắm",
+  "amount": 199000,
+  "date": "2026-12-10",
+  "note": "Khoản chi áo thun trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 11,
+  "title": "Giày thể thao",
+  "category": "Mua sắm",
+  "amount": 650000,
+  "date": "2026-12-11",
+  "note": "Khoản chi giày thể thao trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 12,
+  "title": "Ốp lưng điện thoại",
+  "category": "Mua sắm",
+  "amount": 89000,
+  "date": "2026-12-12",
+  "note": "Khoản chi ốp lưng điện thoại trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 13,
+  "title": "Xem phim",
+  "category": "Giải trí",
+  "amount": 95000,
+  "date": "2026-12-13",
+  "note": "Khoản chi xem phim trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 14,
+  "title": "Netflix tháng",
+  "category": "Giải trí",
+  "amount": 180000,
+  "date": "2026-12-14",
+  "note": "Khoản chi netflix tháng trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 15,
+  "title": "Sách giải trí",
+  "category": "Giải trí",
+  "amount": 110000,
+  "date": "2026-12-15",
+  "note": "Khoản chi sách giải trí trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 16,
+  "title": "Tiền điện",
+  "category": "Hóa đơn",
+  "amount": 420000,
+  "date": "2026-12-16",
+  "note": "Khoản chi tiền điện trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 17,
+  "title": "Tiền nước",
+  "category": "Hóa đơn",
+  "amount": 95000,
+  "date": "2026-12-17",
+  "note": "Khoản chi tiền nước trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 18,
+  "title": "Internet",
+  "category": "Hóa đơn",
+  "amount": 220000,
+  "date": "2026-12-18",
+  "note": "Khoản chi internet trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 19,
+  "title": "Gói 4G",
+  "category": "Hóa đơn",
+  "amount": 120000,
+  "date": "2026-12-19",
+  "note": "Khoản chi gói 4g trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 20,
+  "title": "Khám răng",
+  "category": "Sức khỏe",
+  "amount": 350000,
+  "date": "2026-12-20",
+  "note": "Khoản chi khám răng trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 21,
+  "title": "Thuốc cảm",
+  "category": "Sức khỏe",
+  "amount": 85000,
+  "date": "2026-12-21",
+  "note": "Khoản chi thuốc cảm trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 22,
+  "title": "Khóa học tiếng Anh",
+  "category": "Học tập",
+  "amount": 900000,
+  "date": "2026-12-22",
+  "note": "Khoản chi khóa học tiếng anh trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 23,
+  "title": "Mua tài liệu",
+  "category": "Học tập",
+  "amount": 150000,
+  "date": "2026-12-23",
+  "note": "Khoản chi mua tài liệu trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ },
+ {
+  "id": 24,
+  "title": "In ấn bài tập",
+  "category": "Học tập",
+  "amount": 35000,
+  "date": "2026-12-24",
+  "note": "Khoản chi in ấn bài tập trong tháng 12, ghi lại để theo dõi ngân sách cá nhân và cân đối chi tiêu hằng tháng."
+ }
+]
