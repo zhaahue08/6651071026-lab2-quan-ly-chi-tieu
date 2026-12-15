@@ -1,0 +1,15 @@
+# Quản lý chi tiêu cá nhân
+
+- Sinh viên: Hồ Gia Huệ – MSSV 6651071026
+- Giảng viên: Trần Thị Minh Ánh
+- Biến thể cá nhân: S = 34, D = 4, F = 6, C = 1
+- Đề tài: Quản lý chi tiêu cá nhân (dữ liệu tự tạo)
+- Ba tính năng: Infinite scroll, Yêu thích (localStorage), Dark/Light mode
+- Màu chủ đạo: Emerald #059669
+
+## Công nghệ
+React 18, TypeScript (strict), Vite, Tailwind CSS, React Router v6, Vitest, ESLint
+
+## Cách chạy
+npm install
+npm run dev
