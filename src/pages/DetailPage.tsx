@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import data from '../data/data.json';
 import { useApp } from '../AppContext';
@@ -8,7 +9,12 @@ export default function DetailPage() {
   const { id } = useParams();
   const { favorites, toggleFavorite } = useApp();
   const item = (data as Expense[]).find((i) => String(i.id) === id);
-
+  useEffect(() => {
+    if (item) document.title = `${item.title} – Chi tiêu`;
+    return () => {
+      document.title = 'Quản lý chi tiêu cá nhân';
+    };
+  }, [item]);
   if (!item) {
     return (
       <p>
