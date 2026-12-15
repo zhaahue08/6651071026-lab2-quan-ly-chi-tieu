@@ -1,3 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+:focus-visible {
+  outline: 3px solid #047857;
+  outline-offset: 2px;
+}
