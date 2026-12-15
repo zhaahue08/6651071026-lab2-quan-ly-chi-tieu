@@ -23,3 +23,5 @@ npm run dev
 
 ## Link deploy
 https://lab2-chi-tieu-6651071026-hue.vercel.app/
+
+- Lighthouse (Mobile): Performance 80 · Accessibility 100 · Best Practices 96
