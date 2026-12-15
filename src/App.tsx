@@ -21,6 +21,9 @@ export default function App() {
           />
         </Routes>
       </main>
+            <footer className="py-6 text-center text-sm text-slate-600 dark:text-slate-300">
+        Hồ Gia Huệ – 6651071026 – LAB2
+      </footer>
     </div>
   );
 }
