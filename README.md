@@ -19,3 +19,7 @@ npm run dev
 - npx tsc --noEmit: 0 lỗi
 - npx eslint .: 0 lỗi, 0 cảnh báo
 - npm run test: 6/6 test pass
+
+
+## Link deploy
+https://lab2-chi-tieu-6651071026-hue.vercel.app/
