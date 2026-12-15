@@ -13,3 +13,9 @@ React 18, TypeScript (strict), Vite, Tailwind CSS, React Router v6, Vitest, ESLi
 ## Cách chạy
 npm install
 npm run dev
+
+
+## Kiểm tra chất lượng
+- npx tsc --noEmit: 0 lỗi
+- npx eslint .: 0 lỗi, 0 cảnh báo
+- npm run test: 6/6 test pass
