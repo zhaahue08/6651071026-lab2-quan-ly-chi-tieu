@@ -25,3 +25,7 @@ npm run dev
 https://lab2-chi-tieu-6651071026-hue.vercel.app/
 
 - Lighthouse (Mobile): Performance 80 · Accessibility 100 · Best Practices 96
+
+
+## Video demo
+https://drive.google.com/drive/folders/1J7EupY2HphxBDXXv4Ylf6O1hjMCDNU1F?usp=drive_link
